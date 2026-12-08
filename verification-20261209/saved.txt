@@ -1,0 +1,8 @@
+R1 1 190 210 UNCONNECTED
+R1 2 230 210 MCP_TEST
+R2 1 390 210 MCP_TEST
+R2 2 430 210 UNCONNECTED
+ERROR: Invalid method. Must be one of: configure cget -acquire -disown -delete GetDataVersion GetDesignDataVersion GetDataRelease GetInterfaceVersion GetDesign GetDesignAndSchematics GetOpenDesign GetOpenDesigns GetLib GetLibAndSchematics GetOpenLib IsLibPersistent IsDesignPersistent GetOccByCanonicalName GetStringPtrFromIndex GetIndexForString GetActiveDesign GetFlatNetNamingStrategy IsFlatNetModificationRegistrationActive IsObjLocked NewDesignsIter NewLibsIter SetFlatNetNamingStrategy CreateLib CreateDesign MarkAllLibForSave CopyLibAll RemoveLib RemoveDesign FindExternalDesignsToBeRemoved GetUniqueStringFromObject GetObjectFromUniqueStr SetBit IsBitSet IsEditingDisabledInSession
+Invalid method. Must be one of: configure cget -acquire -disown -delete GetDataVersion GetDesignDataVersion GetDataRelease GetInterfaceVersion GetDesign GetDesignAndSchematics GetOpenDesign GetOpenDesigns GetLib GetLibAndSchematics GetOpenLib IsLibPersistent IsDesignPersistent GetOccByCanonicalName GetStringPtrFromIndex GetIndexForString GetActiveDesign GetFlatNetNamingStrategy IsFlatNetModificationRegistrationActive IsObjLocked NewDesignsIter NewLibsIter SetFlatNetNamingStrategy CreateLib CreateDesign MarkAllLibForSave CopyLibAll RemoveLib RemoveDesign FindExternalDesignsToBeRemoved GetUniqueStringFromObject GetObjectFromUniqueStr SetBit IsBitSet IsEditingDisabledInSession
+    while executing
+"$session SaveDesign $design"

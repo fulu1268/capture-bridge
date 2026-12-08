@@ -1,0 +1,8 @@
+R1 1 190 210 UNCONNECTED
+R1 2 230 210 {}
+R2 1 390 210 {}
+R2 2 430 210 UNCONNECTED
+ERROR: invalid command name "DboSession_SaveDesign"
+invalid command name "DboSession_SaveDesign"
+    while executing
+"DboSession_SaveDesign $session $design"
