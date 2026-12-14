@@ -1,0 +1,70 @@
+{
+  "ntc": {
+    "file": "ntcle100.pdf",
+    "title": "Vishay NTCLE100E3",
+    "revision": "29049 07-May-2025",
+    "url": "https://www.vishay.com/docs/29049/ntcle100.pdf",
+    "document_id": "f9d6153738198dc705ed681c3b55e70a6571f8fee13a4ed7b2b41e49973cb9c9",
+    "pages": 17,
+    "visual_review_pages": []
+  },
+  "adc": {
+    "file": "adc128s102-sep.pdf",
+    "title": "TI ADC128S102-SEP",
+    "revision": "SNAS825A April 2022",
+    "url": "https://www.ti.com/lit/ds/symlink/adc128s102-sep.pdf",
+    "document_id": "035b2eac90c1071bc384af7c749d967103cfbd3ca9ea3f220cce17776afd6cc7",
+    "pages": 31,
+    "visual_review_pages": []
+  },
+  "buck": {
+    "file": "tps7h4010-sep.pdf",
+    "title": "TI TPS7H4010-SEP",
+    "revision": "SNVSBL0A December 2021",
+    "url": "https://www.ti.com/lit/ds/symlink/tps7h4010-sep.pdf",
+    "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+    "pages": 52,
+    "visual_review_pages": []
+  },
+  "fpga_package": {
+    "file": "polarfire-packaging.pdf",
+    "title": "Microchip PolarFire Packaging",
+    "revision": "DS50003403H 2025",
+    "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/FPGA/ProductDocuments/PackagingSpecifications/polarfire_fpga_packaging_and_pin_descriptions_ug0722_v12.pdf",
+    "document_id": "c2b15b5ea4db05f09b2f773db3f7705fcc2efb2e11ef025d0577615d6acc096a",
+    "pages": 52,
+    "visual_review_pages": []
+  },
+  "fpga_board": {
+    "file": "polarfire-board.pdf",
+    "title": "Microchip PolarFire Board Design",
+    "revision": "DS50003612C 2026",
+    "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/FPGA/ProductDocuments/UserGuides/PolarFire_FPGA_Board_Design_UG0726_V11.pdf",
+    "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+    "pages": 37,
+    "visual_review_pages": []
+  },
+  "osc": {
+    "file": "sco105.pdf",
+    "title": "SUNNY SCO-10 family",
+    "revision": "Undated; retrieved 2026-12-13",
+    "url": "http://www.sunny.co.kr/html/goods_download.php?idx=45&download=1",
+    "document_id": "9fb5331096bcf90a72117bd0338eeee88bed7b86a2d2c789924903f69321c4cb",
+    "pages": 3,
+    "visual_review_pages": []
+  },
+  "clock_buffer": {
+    "file": "sn74lvc1g125.pdf",
+    "title": "TI SN74LVC1G125",
+    "revision": "SCES223U August 2026",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g125.pdf",
+    "document_id": "1098d46e4565695e9823a08309bc581e2c9ead26b19e99a43a011a38642b27ca",
+    "pages": 52,
+    "visual_review_pages": [
+      42,
+      43,
+      50,
+      51
+    ]
+  }
+}

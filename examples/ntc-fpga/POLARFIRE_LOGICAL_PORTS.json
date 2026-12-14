@@ -1,0 +1,154 @@
+{
+  "mpn": "POLARFIRE_LOGICAL_PORTS",
+  "package": "NO_FOOTPRINT",
+  "reviewed": true,
+  "pins": {
+    "CSN": {
+      "name": "CSN",
+      "type": "passive",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 4
+      }
+    },
+    "SCLK": {
+      "name": "SCLK",
+      "type": "passive",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 4
+      }
+    },
+    "MOSI": {
+      "name": "MOSI",
+      "type": "passive",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 4
+      }
+    },
+    "MISO": {
+      "name": "MISO",
+      "type": "passive",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 4
+      }
+    },
+    "CLK20": {
+      "name": "CLK20",
+      "type": "passive",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 4
+      }
+    },
+    "TCK": {
+      "name": "TCK",
+      "type": "passive",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 17
+      }
+    },
+    "TDO": {
+      "name": "TDO",
+      "type": "passive",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 17
+      }
+    },
+    "TMS": {
+      "name": "TMS",
+      "type": "passive",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 17
+      }
+    },
+    "TDI": {
+      "name": "TDI",
+      "type": "passive",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 17
+      }
+    },
+    "TRSTB": {
+      "name": "TRSTB",
+      "type": "passive",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 17
+      }
+    },
+    "DEVRST": {
+      "name": "DEVRST",
+      "type": "passive",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 16
+      }
+    },
+    "VDD": {
+      "name": "VDD",
+      "type": "passive",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 4
+      }
+    },
+    "VDD18": {
+      "name": "VDD18",
+      "type": "passive",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 4
+      }
+    },
+    "VDD25": {
+      "name": "VDD25",
+      "type": "passive",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 4
+      }
+    },
+    "VDDI3": {
+      "name": "VDDI3",
+      "type": "passive",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 4
+      }
+    },
+    "GPIO3V3": {
+      "name": "GPIO3V3",
+      "type": "passive",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 4
+      }
+    },
+    "AUX3V3": {
+      "name": "AUX3V3",
+      "type": "passive",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 4
+      }
+    },
+    "VSS": {
+      "name": "VSS",
+      "type": "passive",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 4
+      }
+    }
+  },
+  "limitations": [
+    "Logical interface contract only. SPI/clock are application signals. No package pin numbers or PCB mapping."
+  ]
+}

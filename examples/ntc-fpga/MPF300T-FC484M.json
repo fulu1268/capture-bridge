@@ -1,0 +1,36 @@
+{
+  "mpn": "MPF300T-FC484M",
+  "package": "FC484M",
+  "reviewed": false,
+  "pins": {},
+  "facts": [
+    {
+      "name": "package_exists",
+      "value": "MPF300T/TS FC484M mechanical drawing",
+      "source": {
+        "document_id": "c2b15b5ea4db05f09b2f773db3f7705fcc2efb2e11ef025d0577615d6acc096a",
+        "page": 27
+      }
+    },
+    {
+      "name": "required_rails",
+      "value": "VDD, VDD18, VDD25 and bank/auxiliary supplies; 3.3 V alone is insufficient",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 3
+      }
+    },
+    {
+      "name": "power_estimate_required",
+      "value": true,
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 4
+      }
+    }
+  ],
+  "limitations": [
+    "Public FC484M BSDL obtained for MPF300TS. Exact MPF300T package pin assignment/bank/clock mapping still requires reconciliation; existing FCG484 records are not silently substituted.",
+    "Power current and decoupling depend on implemented logic and PCB."
+  ]
+}

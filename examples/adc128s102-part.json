@@ -1,0 +1,170 @@
+{
+  "mpn": "ADC128S102",
+  "package": "PW",
+  "reviewed": true,
+  "review_note": "Pin table checked against TI SNAS298G PDF page 3. Electrical facts below are paraphrased; raw PDF stays local.",
+  "pins": {
+    "1": {
+      "name": "CS",
+      "type": "input",
+      "source": {
+        "document_id": "e1fff68c2a385dd3cad6b1b4f1ad4adc6f61ddb99fa7999ca07341a36eba1c22",
+        "page": 3
+      }
+    },
+    "2": {
+      "name": "VA",
+      "type": "power",
+      "source": {
+        "document_id": "e1fff68c2a385dd3cad6b1b4f1ad4adc6f61ddb99fa7999ca07341a36eba1c22",
+        "page": 3
+      }
+    },
+    "3": {
+      "name": "AGND",
+      "type": "power",
+      "source": {
+        "document_id": "e1fff68c2a385dd3cad6b1b4f1ad4adc6f61ddb99fa7999ca07341a36eba1c22",
+        "page": 3
+      }
+    },
+    "4": {
+      "name": "IN0",
+      "type": "input",
+      "source": {
+        "document_id": "e1fff68c2a385dd3cad6b1b4f1ad4adc6f61ddb99fa7999ca07341a36eba1c22",
+        "page": 3
+      }
+    },
+    "5": {
+      "name": "IN1",
+      "type": "input",
+      "source": {
+        "document_id": "e1fff68c2a385dd3cad6b1b4f1ad4adc6f61ddb99fa7999ca07341a36eba1c22",
+        "page": 3
+      }
+    },
+    "6": {
+      "name": "IN2",
+      "type": "input",
+      "source": {
+        "document_id": "e1fff68c2a385dd3cad6b1b4f1ad4adc6f61ddb99fa7999ca07341a36eba1c22",
+        "page": 3
+      }
+    },
+    "7": {
+      "name": "IN3",
+      "type": "input",
+      "source": {
+        "document_id": "e1fff68c2a385dd3cad6b1b4f1ad4adc6f61ddb99fa7999ca07341a36eba1c22",
+        "page": 3
+      }
+    },
+    "8": {
+      "name": "IN4",
+      "type": "input",
+      "source": {
+        "document_id": "e1fff68c2a385dd3cad6b1b4f1ad4adc6f61ddb99fa7999ca07341a36eba1c22",
+        "page": 3
+      }
+    },
+    "9": {
+      "name": "IN5",
+      "type": "input",
+      "source": {
+        "document_id": "e1fff68c2a385dd3cad6b1b4f1ad4adc6f61ddb99fa7999ca07341a36eba1c22",
+        "page": 3
+      }
+    },
+    "10": {
+      "name": "IN6",
+      "type": "input",
+      "source": {
+        "document_id": "e1fff68c2a385dd3cad6b1b4f1ad4adc6f61ddb99fa7999ca07341a36eba1c22",
+        "page": 3
+      }
+    },
+    "11": {
+      "name": "IN7",
+      "type": "input",
+      "source": {
+        "document_id": "e1fff68c2a385dd3cad6b1b4f1ad4adc6f61ddb99fa7999ca07341a36eba1c22",
+        "page": 3
+      }
+    },
+    "12": {
+      "name": "DGND",
+      "type": "power",
+      "source": {
+        "document_id": "e1fff68c2a385dd3cad6b1b4f1ad4adc6f61ddb99fa7999ca07341a36eba1c22",
+        "page": 3
+      }
+    },
+    "13": {
+      "name": "VD",
+      "type": "power",
+      "source": {
+        "document_id": "e1fff68c2a385dd3cad6b1b4f1ad4adc6f61ddb99fa7999ca07341a36eba1c22",
+        "page": 3
+      }
+    },
+    "14": {
+      "name": "DIN",
+      "type": "input",
+      "source": {
+        "document_id": "e1fff68c2a385dd3cad6b1b4f1ad4adc6f61ddb99fa7999ca07341a36eba1c22",
+        "page": 3
+      }
+    },
+    "15": {
+      "name": "DOUT",
+      "type": "output",
+      "source": {
+        "document_id": "e1fff68c2a385dd3cad6b1b4f1ad4adc6f61ddb99fa7999ca07341a36eba1c22",
+        "page": 3
+      }
+    },
+    "16": {
+      "name": "SCLK",
+      "type": "input",
+      "source": {
+        "document_id": "e1fff68c2a385dd3cad6b1b4f1ad4adc6f61ddb99fa7999ca07341a36eba1c22",
+        "page": 3
+      }
+    }
+  },
+  "facts": [
+    {
+      "name": "supply",
+      "value": "VA 2.7..5.25 V; VD 2.7 V..VA",
+      "source": {
+        "document_id": "e1fff68c2a385dd3cad6b1b4f1ad4adc6f61ddb99fa7999ca07341a36eba1c22",
+        "page": 4
+      }
+    },
+    {
+      "name": "bypass",
+      "value": "VA: 1 uF and 100 nF; VD: 100 nF, ceramic, close to power pins",
+      "source": {
+        "document_id": "e1fff68c2a385dd3cad6b1b4f1ad4adc6f61ddb99fa7999ca07341a36eba1c22",
+        "page": 3
+      }
+    },
+    {
+      "name": "input_filter_example",
+      "value": "100 ohm / 33 nF example; verify bandwidth and settling for actual source and channel switching",
+      "source": {
+        "document_id": "e1fff68c2a385dd3cad6b1b4f1ad4adc6f61ddb99fa7999ca07341a36eba1c22",
+        "page": 19
+      }
+    },
+    {
+      "name": "sequencing",
+      "value": "VA rises before or with VD; constrain VD relative to VA during startup",
+      "source": {
+        "document_id": "e1fff68c2a385dd3cad6b1b4f1ad4adc6f61ddb99fa7999ca07341a36eba1c22",
+        "page": 20
+      }
+    }
+  ]
+}

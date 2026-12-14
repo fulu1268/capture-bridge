@@ -1,0 +1,80 @@
+{
+  "mpn": "NTCLE100E3103JB0",
+  "package": "RADIAL",
+  "reviewed": true,
+  "review_note": "Two interchangeable terminals; schematic terminal numbers 1/2 are our convention, not vendor polarity markings.",
+  "pins": {
+    "1": {
+      "name": "NTC_A",
+      "type": "passive",
+      "source": {
+        "document_id": "f9d6153738198dc705ed681c3b55e70a6571f8fee13a4ed7b2b41e49973cb9c9",
+        "page": 2
+      }
+    },
+    "2": {
+      "name": "NTC_B",
+      "type": "passive",
+      "source": {
+        "document_id": "f9d6153738198dc705ed681c3b55e70a6571f8fee13a4ed7b2b41e49973cb9c9",
+        "page": 2
+      }
+    }
+  },
+  "facts": [
+    {
+      "name": "r25_ohm",
+      "value": 10000,
+      "source": {
+        "document_id": "f9d6153738198dc705ed681c3b55e70a6571f8fee13a4ed7b2b41e49973cb9c9",
+        "page": 2
+      }
+    },
+    {
+      "name": "r25_tolerance_pct",
+      "value": 5,
+      "source": {
+        "document_id": "f9d6153738198dc705ed681c3b55e70a6571f8fee13a4ed7b2b41e49973cb9c9",
+        "page": 2
+      }
+    },
+    {
+      "name": "beta25_85_k",
+      "value": 3977,
+      "source": {
+        "document_id": "f9d6153738198dc705ed681c3b55e70a6571f8fee13a4ed7b2b41e49973cb9c9",
+        "page": 2
+      }
+    },
+    {
+      "name": "beta_tolerance_pct",
+      "value": 0.75,
+      "source": {
+        "document_id": "f9d6153738198dc705ed681c3b55e70a6571f8fee13a4ed7b2b41e49973cb9c9",
+        "page": 2
+      }
+    },
+    {
+      "name": "operating_temperature_c",
+      "value": {
+        "min": -40,
+        "max": 125
+      },
+      "source": {
+        "document_id": "f9d6153738198dc705ed681c3b55e70a6571f8fee13a4ed7b2b41e49973cb9c9",
+        "page": 1
+      }
+    },
+    {
+      "name": "dissipation_mw_per_k",
+      "value": 7,
+      "source": {
+        "document_id": "f9d6153738198dc705ed681c3b55e70a6571f8fee13a4ed7b2b41e49973cb9c9",
+        "page": 1
+      }
+    }
+  ],
+  "limitations": [
+    "User retains this part: -55..-40 C is outside specified operation and requires measurement; no guaranteed accuracy there."
+  ]
+}

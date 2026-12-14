@@ -1,0 +1,348 @@
+{
+  "mpn": "TPS7H4010-SEP",
+  "package": "RNP30_EP",
+  "reviewed": true,
+  "pins": {
+    "1": {
+      "name": "SW_1",
+      "type": "power",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 3
+      },
+      "datasheet_name": "SW"
+    },
+    "2": {
+      "name": "SW_2",
+      "type": "power",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 3
+      },
+      "datasheet_name": "SW"
+    },
+    "3": {
+      "name": "SW_3",
+      "type": "power",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 3
+      },
+      "datasheet_name": "SW"
+    },
+    "4": {
+      "name": "SW_4",
+      "type": "power",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 3
+      },
+      "datasheet_name": "SW"
+    },
+    "5": {
+      "name": "SW_5",
+      "type": "power",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 3
+      },
+      "datasheet_name": "SW"
+    },
+    "6": {
+      "name": "CBOOT",
+      "type": "input",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 3
+      }
+    },
+    "7": {
+      "name": "VCC",
+      "type": "power",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 3
+      }
+    },
+    "8": {
+      "name": "BIAS",
+      "type": "input",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 3
+      }
+    },
+    "9": {
+      "name": "RT",
+      "type": "input",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 3
+      }
+    },
+    "10": {
+      "name": "SS_TRK",
+      "type": "input",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 3
+      }
+    },
+    "11": {
+      "name": "FB",
+      "type": "input",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 3
+      }
+    },
+    "12": {
+      "name": "NC_12",
+      "type": "passive",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 3
+      },
+      "datasheet_name": "NC"
+    },
+    "13": {
+      "name": "NC_13",
+      "type": "passive",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 3
+      },
+      "datasheet_name": "NC"
+    },
+    "14": {
+      "name": "NC_14",
+      "type": "passive",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 3
+      },
+      "datasheet_name": "NC"
+    },
+    "15": {
+      "name": "NC_15",
+      "type": "passive",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 3
+      },
+      "datasheet_name": "NC"
+    },
+    "16": {
+      "name": "PGOOD",
+      "type": "output",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 3
+      }
+    },
+    "17": {
+      "name": "SYNC_MODE",
+      "type": "input",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 4
+      }
+    },
+    "18": {
+      "name": "EN",
+      "type": "input",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 4
+      }
+    },
+    "19": {
+      "name": "AGND",
+      "type": "power",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 4
+      }
+    },
+    "20": {
+      "name": "PVIN_20",
+      "type": "power",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 4
+      },
+      "datasheet_name": "PVIN"
+    },
+    "21": {
+      "name": "PVIN_21",
+      "type": "power",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 4
+      },
+      "datasheet_name": "PVIN"
+    },
+    "22": {
+      "name": "PVIN_22",
+      "type": "power",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 4
+      },
+      "datasheet_name": "PVIN"
+    },
+    "23": {
+      "name": "PGND_23",
+      "type": "power",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 4
+      },
+      "datasheet_name": "PGND"
+    },
+    "24": {
+      "name": "PGND_24",
+      "type": "power",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 4
+      },
+      "datasheet_name": "PGND"
+    },
+    "25": {
+      "name": "PGND_25",
+      "type": "power",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 4
+      },
+      "datasheet_name": "PGND"
+    },
+    "26": {
+      "name": "PGND_26",
+      "type": "power",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 4
+      },
+      "datasheet_name": "PGND"
+    },
+    "27": {
+      "name": "NC_27",
+      "type": "passive",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 4
+      },
+      "datasheet_name": "NC"
+    },
+    "28": {
+      "name": "NC_28",
+      "type": "passive",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 4
+      },
+      "datasheet_name": "NC"
+    },
+    "29": {
+      "name": "NC_29",
+      "type": "passive",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 4
+      },
+      "datasheet_name": "NC"
+    },
+    "30": {
+      "name": "NC_30",
+      "type": "passive",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 4
+      },
+      "datasheet_name": "NC"
+    },
+    "EP": {
+      "name": "DAP",
+      "type": "power",
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 4
+      }
+    }
+  },
+  "facts": [
+    {
+      "name": "input_voltage_v",
+      "value": {
+        "min": 3.5,
+        "max": 32
+      },
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 7
+      }
+    },
+    {
+      "name": "maximum_output_current_a",
+      "value": 6,
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 1
+      }
+    },
+    {
+      "name": "feedback_reference_v",
+      "value": 1.006,
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 30
+      }
+    },
+    {
+      "name": "bootstrap_capacitance_f",
+      "value": 4.7e-07,
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 3
+      }
+    },
+    {
+      "name": "vcc_capacitance_f",
+      "value": 2.2e-06,
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 3
+      }
+    },
+    {
+      "name": "default_switching_hz",
+      "value": 500000,
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 30
+      }
+    },
+    {
+      "name": "nc_ground_recommended",
+      "value": true,
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 3
+      }
+    },
+    {
+      "name": "exposed_pad_ground_required",
+      "value": true,
+      "source": {
+        "document_id": "61710240936d1864882ead1923d2ce8f347c3ff921180043b14ae1c350414c85",
+        "page": 4
+      }
+    }
+  ],
+  "limitations": [
+    "EP is a logical exposed-pad pin ID; PCB footprint pad mapping must be explicitly verified.",
+    "Inductor, effective output capacitance, loop response and thermal performance require verification at 5 V / 3.3 V / 3 A."
+  ]
+}

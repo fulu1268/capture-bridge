@@ -2,21 +2,22 @@
 
 OrCAD Capture 내부 Tcl과 Python MCP를 연결하는 실험 프로젝트입니다.
 
-현재 MCP 도구는 `capture_status` 하나입니다. Tcl 버전과 Capture DB 세션 유무를 조회합니다. TCP 브리지는 `127.0.0.1:47821`에서 고정된 `PING` 요청을 처리합니다.
+데이터시트 PDF를 SQLite에 등록하고 출처를 검토한 핀 정보로 회로를 생성합니다. Capture에서 저장·재열기 후 실제 연결과 표시값을 체크리스트로 검토합니다. Tcl 브리지는 로컬 127.0.0.1 포트 47821에서 JSON 요청을 받습니다.
+
+[NTC 및 PolarFire R4 예제](examples/ntc-fpga/README.md)에서 DB 구성과 MCP 호출 순서를 확인하세요. FPGA는 기능 단자만 표시하며 실제 484볼 매핑과 PCB 풋프린트는 미완료입니다. 단일 페이지 R4를 사용하세요. 다중 페이지 전원 연결은 검증을 통과하지 못했습니다.
 
 ## 실행 환경
 
 - Windows와 설치된 OrCAD Capture
 - Python 3.10 이상과 MCP Python SDK
-- 실제 검증 환경은 Capture CIS Lite 17.2-2016 S038, Tcl 8.6.0입니다.
-- OrCAD X 호환성은 아직 실측하지 않았습니다.
+- R4 검증 환경은 OrCAD X Professional Plus 26.1-2026-P001과 Tcl 8.6.5입니다.
 
 ## 시작하기
 
 저장소를 예시 위치 `C:/work/capture-bridge`에 복제한 경우 아래 순서로 실행합니다. 경로는 실제 복제 위치에 맞춰 변경하세요.
 
 ```powershell
-git clone https://github.com/fulu1268/capture-bridge.git C:/work/capture-bridge
+git clone --branch codex/orcad-x-26.1 https://github.com/fulu1268/capture-bridge.git C:/work/capture-bridge
 cd C:/work/capture-bridge
 python -m venv .venv
 .venv/Scripts/python.exe -m pip install -r requirements.txt
@@ -56,17 +57,17 @@ source {C:/work/capture-bridge/bridge.tcl}
 브리지 종료 명령입니다.
 
 ```tcl
-close $::orcad_spike::listener
-unset ::orcad_spike::listener
+close $::capture_bridge::listener
+unset ::capture_bridge::listener
 ```
 
-## 회로 생성 검증
+## 이전 Capture CIS Lite 17.2 실험 기록
 
 [verification-20261209/RESULT.md](verification-20261209/RESULT.md)에 실제 실행 결과를 기록했습니다.
 
 - Tcl로 저항 R1·R2를 배치하고 R1.2와 R2.1을 MCP_TEST 넷으로 연결했습니다.
 - GUI 저장 후 새 Capture 프로세스에서 다시 열어 핀별 연결과 와이어 1개를 검증했습니다.
-- 배치·배선 기능은 별도 Tcl 실험 스크립트이며 MCP 도구로 아직 연결하지 않았습니다.
+- 배치·배선 기능은 별도 Tcl 실험 스크립트이며 당시 MCP 도구에는 연결하지 않았습니다.
 - 시험 세션에서 DB 저장 API가 노출되지 않았습니다. 원인은 미확인이며 Lite 제한이라고 확정하지 않았습니다.
 - `wire-and-save.tcl`과 `save.tcl`은 실패한 저장 API 탐색도 포함합니다. `reopened.txt`가 최종 연결 검증 결과입니다.
 

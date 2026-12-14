@@ -1,0 +1,87 @@
+{
+  "name": "ADC128S102_DEMO",
+  "description": "Low-impedance 0..5 V IN0, external VA=5 V and VD=3.3 V, SPI interface. IN1..IN7 exposed as named terminals. No FPGA or PCB layout included. RC values are conditional datasheet example values.",
+  "components": [
+    {
+      "ref": "U1",
+      "mpn": "ADC128S102",
+      "package": "PW",
+      "value": "ADC128S102",
+      "x": 500,
+      "y": 300,
+      "connections": {
+        "1": "SPI_CS_N",
+        "2": "VA_5V",
+        "3": "GND",
+        "4": "ADC_IN0",
+        "5": "IN1",
+        "6": "IN2",
+        "7": "IN3",
+        "8": "IN4",
+        "9": "IN5",
+        "10": "IN6",
+        "11": "IN7",
+        "12": "GND",
+        "13": "VD_3V3",
+        "14": "SPI_MOSI",
+        "15": "SPI_MISO",
+        "16": "SPI_SCLK"
+      }
+    },
+    {
+      "ref": "R1",
+      "kind": "R",
+      "value": "100",
+      "x": 200,
+      "y": 300,
+      "connections": {
+        "1": "AIN0_EXT",
+        "2": "ADC_IN0"
+      }
+    },
+    {
+      "ref": "C1",
+      "kind": "C",
+      "value": "33n",
+      "x": 200,
+      "y": 500,
+      "connections": {
+        "1": "ADC_IN0",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C2",
+      "kind": "C",
+      "value": "1u",
+      "x": 900,
+      "y": 300,
+      "connections": {
+        "1": "VA_5V",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C3",
+      "kind": "C",
+      "value": "100n",
+      "x": 1100,
+      "y": 300,
+      "connections": {
+        "1": "VA_5V",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C4",
+      "kind": "C",
+      "value": "100n",
+      "x": 900,
+      "y": 500,
+      "connections": {
+        "1": "VD_3V3",
+        "2": "GND"
+      }
+    }
+  ]
+}

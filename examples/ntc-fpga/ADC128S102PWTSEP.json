@@ -1,0 +1,202 @@
+{
+  "mpn": "ADC128S102PWTSEP",
+  "package": "PW16",
+  "reviewed": true,
+  "pins": {
+    "1": {
+      "name": "CS",
+      "type": "input",
+      "source": {
+        "document_id": "035b2eac90c1071bc384af7c749d967103cfbd3ca9ea3f220cce17776afd6cc7",
+        "page": 3
+      }
+    },
+    "2": {
+      "name": "VA",
+      "type": "power",
+      "source": {
+        "document_id": "035b2eac90c1071bc384af7c749d967103cfbd3ca9ea3f220cce17776afd6cc7",
+        "page": 3
+      }
+    },
+    "3": {
+      "name": "AGND",
+      "type": "power",
+      "source": {
+        "document_id": "035b2eac90c1071bc384af7c749d967103cfbd3ca9ea3f220cce17776afd6cc7",
+        "page": 3
+      }
+    },
+    "4": {
+      "name": "IN0",
+      "type": "input",
+      "source": {
+        "document_id": "035b2eac90c1071bc384af7c749d967103cfbd3ca9ea3f220cce17776afd6cc7",
+        "page": 3
+      }
+    },
+    "5": {
+      "name": "IN1",
+      "type": "input",
+      "source": {
+        "document_id": "035b2eac90c1071bc384af7c749d967103cfbd3ca9ea3f220cce17776afd6cc7",
+        "page": 3
+      }
+    },
+    "6": {
+      "name": "IN2",
+      "type": "input",
+      "source": {
+        "document_id": "035b2eac90c1071bc384af7c749d967103cfbd3ca9ea3f220cce17776afd6cc7",
+        "page": 3
+      }
+    },
+    "7": {
+      "name": "IN3",
+      "type": "input",
+      "source": {
+        "document_id": "035b2eac90c1071bc384af7c749d967103cfbd3ca9ea3f220cce17776afd6cc7",
+        "page": 3
+      }
+    },
+    "8": {
+      "name": "IN4",
+      "type": "input",
+      "source": {
+        "document_id": "035b2eac90c1071bc384af7c749d967103cfbd3ca9ea3f220cce17776afd6cc7",
+        "page": 3
+      }
+    },
+    "9": {
+      "name": "IN5",
+      "type": "input",
+      "source": {
+        "document_id": "035b2eac90c1071bc384af7c749d967103cfbd3ca9ea3f220cce17776afd6cc7",
+        "page": 3
+      }
+    },
+    "10": {
+      "name": "IN6",
+      "type": "input",
+      "source": {
+        "document_id": "035b2eac90c1071bc384af7c749d967103cfbd3ca9ea3f220cce17776afd6cc7",
+        "page": 3
+      }
+    },
+    "11": {
+      "name": "IN7",
+      "type": "input",
+      "source": {
+        "document_id": "035b2eac90c1071bc384af7c749d967103cfbd3ca9ea3f220cce17776afd6cc7",
+        "page": 3
+      }
+    },
+    "12": {
+      "name": "DGND",
+      "type": "power",
+      "source": {
+        "document_id": "035b2eac90c1071bc384af7c749d967103cfbd3ca9ea3f220cce17776afd6cc7",
+        "page": 3
+      }
+    },
+    "13": {
+      "name": "VD",
+      "type": "power",
+      "source": {
+        "document_id": "035b2eac90c1071bc384af7c749d967103cfbd3ca9ea3f220cce17776afd6cc7",
+        "page": 3
+      }
+    },
+    "14": {
+      "name": "DIN",
+      "type": "input",
+      "source": {
+        "document_id": "035b2eac90c1071bc384af7c749d967103cfbd3ca9ea3f220cce17776afd6cc7",
+        "page": 3
+      }
+    },
+    "15": {
+      "name": "DOUT",
+      "type": "output",
+      "source": {
+        "document_id": "035b2eac90c1071bc384af7c749d967103cfbd3ca9ea3f220cce17776afd6cc7",
+        "page": 3
+      }
+    },
+    "16": {
+      "name": "SCLK",
+      "type": "input",
+      "source": {
+        "document_id": "035b2eac90c1071bc384af7c749d967103cfbd3ca9ea3f220cce17776afd6cc7",
+        "page": 3
+      }
+    }
+  },
+  "facts": [
+    {
+      "name": "va_v",
+      "value": {
+        "min": 2.7,
+        "max": 5.25
+      },
+      "source": {
+        "document_id": "035b2eac90c1071bc384af7c749d967103cfbd3ca9ea3f220cce17776afd6cc7",
+        "page": 4
+      }
+    },
+    {
+      "name": "vd_v",
+      "value": {
+        "min": 2.7,
+        "max": "VA"
+      },
+      "source": {
+        "document_id": "035b2eac90c1071bc384af7c749d967103cfbd3ca9ea3f220cce17776afd6cc7",
+        "page": 4
+      }
+    },
+    {
+      "name": "resolution_bits",
+      "value": 12,
+      "source": {
+        "document_id": "035b2eac90c1071bc384af7c749d967103cfbd3ca9ea3f220cce17776afd6cc7",
+        "page": 1
+      }
+    },
+    {
+      "name": "va_decoupling_f",
+      "value": [
+        1e-06,
+        1e-07
+      ],
+      "source": {
+        "document_id": "035b2eac90c1071bc384af7c749d967103cfbd3ca9ea3f220cce17776afd6cc7",
+        "page": 3
+      }
+    },
+    {
+      "name": "vd_decoupling_f",
+      "value": [
+        1e-07
+      ],
+      "source": {
+        "document_id": "035b2eac90c1071bc384af7c749d967103cfbd3ca9ea3f220cce17776afd6cc7",
+        "page": 3
+      }
+    },
+    {
+      "name": "throughput_sps",
+      "value": {
+        "min": 50000,
+        "max": 1000000
+      },
+      "source": {
+        "document_id": "035b2eac90c1071bc384af7c749d967103cfbd3ca9ea3f220cce17776afd6cc7",
+        "page": 1
+      }
+    }
+  ],
+  "limitations": [
+    "SAR source settling and sensor multiplexing require application-specific verification."
+  ]
+}

@@ -1,0 +1,1389 @@
+{
+  "name": "NTC_POLARFIRE_PORTS_R4",
+  "status": "PARTIAL_NOT_FOR_FABRICATION",
+  "requirements": {
+    "sensor_c": [
+      -55,
+      125
+    ],
+    "p3v3_max_a": 3,
+    "input_v_nominal": 5,
+    "clock_hz": 20000000
+  },
+  "omissions": [
+    "X1 is a logical port block only. FC484M ball mapping, unused banks, XCVR, dedicated straps, final decoupling and current sizing remain open."
+  ],
+  "assumptions": [
+    "SCO105 configured as 5 V pending exact order-code confirmation. No fabrication until confirmed.",
+    "3.3 V rail is also ADC reference and NTC bias.",
+    "ADC IN1..IN7 grounded; only IN0 measured.",
+    "100 ohm / 1 uF ADC input reservoir is provisional; sampling/settling validation required."
+  ],
+  "components": [
+    {
+      "ref": "U1",
+      "kind": "IC",
+      "mpn": "TPS7H4010-SEP",
+      "package": "RNP30_EP",
+      "value": "TPS7H4010-SEP",
+      "page": "BOARD_DRAFT",
+      "x": 180,
+      "y": 140,
+      "connections": {
+        "1": "BUCK_SW",
+        "2": "BUCK_SW",
+        "3": "BUCK_SW",
+        "4": "BUCK_SW",
+        "5": "BUCK_SW",
+        "6": "BUCK_BOOT",
+        "7": "BUCK_VCC",
+        "8": "GND",
+        "9": "BUCK_RT",
+        "10": "BUCK_SS",
+        "11": "BUCK_FB",
+        "16": "P3V3_PGOOD",
+        "17": "P3V3",
+        "18": "BUCK_EN",
+        "19": "GND",
+        "EP": "GND",
+        "20": "P5V_IN",
+        "21": "P5V_IN",
+        "22": "P5V_IN",
+        "12": "GND",
+        "13": "GND",
+        "14": "GND",
+        "15": "GND",
+        "23": "GND",
+        "24": "GND",
+        "25": "GND",
+        "26": "GND",
+        "27": "GND",
+        "28": "GND",
+        "29": "GND",
+        "30": "GND"
+      }
+    },
+    {
+      "ref": "L1",
+      "kind": "L",
+      "value": "2.2u",
+      "value_si": 2.2e-06,
+      "page": "BOARD_DRAFT",
+      "x": 520,
+      "y": 140,
+      "connections": {
+        "1": "BUCK_SW",
+        "2": "P3V3"
+      }
+    },
+    {
+      "ref": "R1",
+      "kind": "R",
+      "value": "22.8k",
+      "value_si": 22800,
+      "page": "BOARD_DRAFT",
+      "x": 740,
+      "y": 140,
+      "connections": {
+        "1": "P3V3",
+        "2": "BUCK_FB"
+      }
+    },
+    {
+      "ref": "R2",
+      "kind": "R",
+      "value": "10k",
+      "value_si": 10000,
+      "page": "BOARD_DRAFT",
+      "x": 960,
+      "y": 140,
+      "connections": {
+        "1": "BUCK_FB",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R3",
+      "kind": "R",
+      "value": "78.7k",
+      "value_si": 78700,
+      "page": "BOARD_DRAFT",
+      "x": 1180,
+      "y": 140,
+      "connections": {
+        "1": "BUCK_RT",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R4",
+      "kind": "R",
+      "value": "100k",
+      "value_si": 100000,
+      "page": "BOARD_DRAFT",
+      "x": 520,
+      "y": 270,
+      "connections": {
+        "1": "P5V_IN",
+        "2": "BUCK_EN"
+      }
+    },
+    {
+      "ref": "R5",
+      "kind": "R",
+      "value": "100k",
+      "value_si": 100000,
+      "page": "BOARD_DRAFT",
+      "x": 740,
+      "y": 270,
+      "connections": {
+        "1": "P3V3",
+        "2": "P3V3_PGOOD"
+      }
+    },
+    {
+      "ref": "C1",
+      "kind": "C",
+      "value": "470n",
+      "value_si": 4.7e-07,
+      "page": "BOARD_DRAFT",
+      "x": 960,
+      "y": 270,
+      "connections": {
+        "1": "BUCK_BOOT",
+        "2": "BUCK_SW"
+      }
+    },
+    {
+      "ref": "C2",
+      "kind": "C",
+      "value": "2.2u",
+      "value_si": 2.2e-06,
+      "page": "BOARD_DRAFT",
+      "x": 1180,
+      "y": 270,
+      "connections": {
+        "1": "BUCK_VCC",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C3",
+      "kind": "C",
+      "value": "22n",
+      "value_si": 2.2e-08,
+      "page": "BOARD_DRAFT",
+      "x": 520,
+      "y": 400,
+      "connections": {
+        "1": "BUCK_SS",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C4",
+      "kind": "C",
+      "value": "10u",
+      "value_si": 1e-05,
+      "page": "BOARD_DRAFT",
+      "x": 740,
+      "y": 400,
+      "connections": {
+        "1": "P5V_IN",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C5",
+      "kind": "C",
+      "value": "10u",
+      "value_si": 1e-05,
+      "page": "BOARD_DRAFT",
+      "x": 960,
+      "y": 400,
+      "connections": {
+        "1": "P5V_IN",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C6",
+      "kind": "C",
+      "value": "470n",
+      "value_si": 4.7e-07,
+      "page": "BOARD_DRAFT",
+      "x": 1180,
+      "y": 400,
+      "connections": {
+        "1": "P5V_IN",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C7",
+      "kind": "C",
+      "value": "22u",
+      "value_si": 2.2e-05,
+      "page": "BOARD_DRAFT",
+      "x": 520,
+      "y": 530,
+      "connections": {
+        "1": "P3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C8",
+      "kind": "C",
+      "value": "22u",
+      "value_si": 2.2e-05,
+      "page": "BOARD_DRAFT",
+      "x": 740,
+      "y": 530,
+      "connections": {
+        "1": "P3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C9",
+      "kind": "C",
+      "value": "22u",
+      "value_si": 2.2e-05,
+      "page": "BOARD_DRAFT",
+      "x": 960,
+      "y": 530,
+      "connections": {
+        "1": "P3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C10",
+      "kind": "C",
+      "value": "22u",
+      "value_si": 2.2e-05,
+      "page": "BOARD_DRAFT",
+      "x": 1180,
+      "y": 530,
+      "connections": {
+        "1": "P3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C11",
+      "kind": "C",
+      "value": "100n",
+      "value_si": 1e-07,
+      "page": "BOARD_DRAFT",
+      "x": 520,
+      "y": 660,
+      "connections": {
+        "1": "P3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "U2",
+      "kind": "IC",
+      "mpn": "ADC128S102PWTSEP",
+      "package": "PW16",
+      "value": "ADC128S102PWTSEP",
+      "page": "BOARD_DRAFT",
+      "x": 180,
+      "y": 1620,
+      "connections": {
+        "1": "ADC_CS_N",
+        "2": "P3V3",
+        "3": "GND",
+        "4": "NTC_ADC",
+        "5": "GND",
+        "6": "GND",
+        "7": "GND",
+        "8": "GND",
+        "9": "GND",
+        "10": "GND",
+        "11": "GND",
+        "12": "GND",
+        "13": "P3V3",
+        "14": "ADC_MOSI",
+        "15": "ADC_MISO",
+        "16": "ADC_SCLK"
+      }
+    },
+    {
+      "ref": "TH1",
+      "kind": "IC",
+      "mpn": "NTCLE100E3103JB0",
+      "package": "RADIAL",
+      "value": "NTCLE100E3103JB0",
+      "page": "BOARD_DRAFT",
+      "x": 500,
+      "y": 1620,
+      "connections": {
+        "1": "NTC_SENSE",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R6",
+      "kind": "R",
+      "value": "10k",
+      "value_si": 10000,
+      "page": "BOARD_DRAFT",
+      "x": 820,
+      "y": 1620,
+      "connections": {
+        "1": "P3V3",
+        "2": "NTC_SENSE"
+      }
+    },
+    {
+      "ref": "R7",
+      "kind": "R",
+      "value": "100",
+      "value_si": 100,
+      "page": "BOARD_DRAFT",
+      "x": 1140,
+      "y": 1620,
+      "connections": {
+        "1": "NTC_SENSE",
+        "2": "NTC_ADC"
+      }
+    },
+    {
+      "ref": "C12",
+      "kind": "C",
+      "value": "1u",
+      "value_si": 1e-06,
+      "page": "BOARD_DRAFT",
+      "x": 1460,
+      "y": 1620,
+      "connections": {
+        "1": "NTC_ADC",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C13",
+      "kind": "C",
+      "value": "1u",
+      "value_si": 1e-06,
+      "page": "BOARD_DRAFT",
+      "x": 180,
+      "y": 1860,
+      "connections": {
+        "1": "P3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C14",
+      "kind": "C",
+      "value": "100n",
+      "value_si": 1e-07,
+      "page": "BOARD_DRAFT",
+      "x": 500,
+      "y": 1860,
+      "connections": {
+        "1": "P3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C15",
+      "kind": "C",
+      "value": "100n",
+      "value_si": 1e-07,
+      "page": "BOARD_DRAFT",
+      "x": 820,
+      "y": 1860,
+      "connections": {
+        "1": "P3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R8",
+      "kind": "R",
+      "value": "10k",
+      "value_si": 10000,
+      "page": "BOARD_DRAFT",
+      "x": 1140,
+      "y": 1860,
+      "connections": {
+        "1": "P3V3",
+        "2": "ADC_CS_N"
+      }
+    },
+    {
+      "ref": "R9",
+      "kind": "R",
+      "value": "10k",
+      "value_si": 10000,
+      "page": "BOARD_DRAFT",
+      "x": 1460,
+      "y": 1860,
+      "connections": {
+        "1": "ADC_SCLK",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "Y1",
+      "kind": "IC",
+      "mpn": "SCO105-20.000MHz",
+      "package": "SMD7050_4",
+      "value": "SCO105-20.000MHz",
+      "page": "BOARD_DRAFT",
+      "x": 180,
+      "y": 2100,
+      "connections": {
+        "1": "OSC_ENABLE",
+        "2": "GND",
+        "3": "CLK20M_RAW",
+        "4": "P5V_IN"
+      }
+    },
+    {
+      "ref": "U3",
+      "kind": "IC",
+      "mpn": "SN74LVC1G125DBVR",
+      "package": "DBV5",
+      "value": "SN74LVC1G125DBVR",
+      "page": "BOARD_DRAFT",
+      "x": 500,
+      "y": 2100,
+      "connections": {
+        "1": "GND",
+        "2": "CLK20M_RAW",
+        "3": "GND",
+        "4": "CLK20M_BUFFER",
+        "5": "P3V3"
+      }
+    },
+    {
+      "ref": "R10",
+      "kind": "R",
+      "value": "10k",
+      "value_si": 10000,
+      "page": "BOARD_DRAFT",
+      "x": 820,
+      "y": 2100,
+      "connections": {
+        "1": "P5V_IN",
+        "2": "OSC_ENABLE"
+      }
+    },
+    {
+      "ref": "R11",
+      "kind": "R",
+      "value": "33",
+      "value_si": 33,
+      "page": "BOARD_DRAFT",
+      "x": 1140,
+      "y": 2100,
+      "connections": {
+        "1": "CLK20M_BUFFER",
+        "2": "CLK20M_FPGA"
+      }
+    },
+    {
+      "ref": "C16",
+      "kind": "C",
+      "value": "100n",
+      "value_si": 1e-07,
+      "page": "BOARD_DRAFT",
+      "x": 1460,
+      "y": 2100,
+      "connections": {
+        "1": "P5V_IN",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C17",
+      "kind": "C",
+      "value": "100n",
+      "value_si": 1e-07,
+      "page": "BOARD_DRAFT",
+      "x": 180,
+      "y": 2340,
+      "connections": {
+        "1": "P3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "U4",
+      "kind": "IC",
+      "mpn": "TPS7H4010-SEP",
+      "package": "RNP30_EP",
+      "value": "TPS7H4010-SEP",
+      "page": "BOARD_DRAFT",
+      "x": 1480,
+      "y": 140,
+      "connections": {
+        "1": "VDD18_SW",
+        "2": "VDD18_SW",
+        "3": "VDD18_SW",
+        "4": "VDD18_SW",
+        "5": "VDD18_SW",
+        "6": "VDD18_BOOT",
+        "7": "VDD18_VCC",
+        "8": "GND",
+        "9": "VDD18_RT",
+        "10": "VDD18_SS",
+        "11": "VDD18_FB",
+        "16": "VDD18_PG",
+        "17": "GND",
+        "18": "P3V3_PGOOD",
+        "19": "GND",
+        "EP": "GND",
+        "20": "P5V_IN",
+        "21": "P5V_IN",
+        "22": "P5V_IN",
+        "12": "GND",
+        "13": "GND",
+        "14": "GND",
+        "15": "GND",
+        "23": "GND",
+        "24": "GND",
+        "25": "GND",
+        "26": "GND",
+        "27": "GND",
+        "28": "GND",
+        "29": "GND",
+        "30": "GND"
+      }
+    },
+    {
+      "ref": "L21",
+      "kind": "L",
+      "value": "2.2u",
+      "value_si": 2.2e-06,
+      "page": "BOARD_DRAFT",
+      "x": 1820,
+      "y": 140,
+      "connections": {
+        "1": "VDD18_SW",
+        "2": "VDD18"
+      }
+    },
+    {
+      "ref": "R21",
+      "kind": "R",
+      "value": "7870",
+      "value_si": 7870,
+      "page": "BOARD_DRAFT",
+      "x": 2040,
+      "y": 140,
+      "connections": {
+        "1": "VDD18",
+        "2": "VDD18_FB"
+      }
+    },
+    {
+      "ref": "R22",
+      "kind": "R",
+      "value": "10k",
+      "value_si": 10000,
+      "page": "BOARD_DRAFT",
+      "x": 2260,
+      "y": 140,
+      "connections": {
+        "1": "VDD18_FB",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R23",
+      "kind": "R",
+      "value": "78.7k",
+      "value_si": 78700,
+      "page": "BOARD_DRAFT",
+      "x": 2480,
+      "y": 140,
+      "connections": {
+        "1": "VDD18_RT",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R25",
+      "kind": "R",
+      "value": "100k",
+      "value_si": 100000,
+      "page": "BOARD_DRAFT",
+      "x": 2040,
+      "y": 270,
+      "connections": {
+        "1": "VDD18",
+        "2": "VDD18_PG"
+      }
+    },
+    {
+      "ref": "C21",
+      "kind": "C",
+      "value": "470n",
+      "value_si": 4.7e-07,
+      "page": "BOARD_DRAFT",
+      "x": 2260,
+      "y": 270,
+      "connections": {
+        "1": "VDD18_BOOT",
+        "2": "VDD18_SW"
+      }
+    },
+    {
+      "ref": "C22",
+      "kind": "C",
+      "value": "2.2u",
+      "value_si": 2.2e-06,
+      "page": "BOARD_DRAFT",
+      "x": 2480,
+      "y": 270,
+      "connections": {
+        "1": "VDD18_VCC",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C23",
+      "kind": "C",
+      "value": "22n",
+      "value_si": 2.2e-08,
+      "page": "BOARD_DRAFT",
+      "x": 1820,
+      "y": 400,
+      "connections": {
+        "1": "VDD18_SS",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C24",
+      "kind": "C",
+      "value": "10u",
+      "value_si": 1e-05,
+      "page": "BOARD_DRAFT",
+      "x": 2040,
+      "y": 400,
+      "connections": {
+        "1": "P5V_IN",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C25",
+      "kind": "C",
+      "value": "10u",
+      "value_si": 1e-05,
+      "page": "BOARD_DRAFT",
+      "x": 2260,
+      "y": 400,
+      "connections": {
+        "1": "P5V_IN",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C26",
+      "kind": "C",
+      "value": "470n",
+      "value_si": 4.7e-07,
+      "page": "BOARD_DRAFT",
+      "x": 2480,
+      "y": 400,
+      "connections": {
+        "1": "P5V_IN",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C27",
+      "kind": "C",
+      "value": "22u",
+      "value_si": 2.2e-05,
+      "page": "BOARD_DRAFT",
+      "x": 1820,
+      "y": 530,
+      "connections": {
+        "1": "VDD18",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C28",
+      "kind": "C",
+      "value": "22u",
+      "value_si": 2.2e-05,
+      "page": "BOARD_DRAFT",
+      "x": 2040,
+      "y": 530,
+      "connections": {
+        "1": "VDD18",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C29",
+      "kind": "C",
+      "value": "22u",
+      "value_si": 2.2e-05,
+      "page": "BOARD_DRAFT",
+      "x": 2260,
+      "y": 530,
+      "connections": {
+        "1": "VDD18",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C30",
+      "kind": "C",
+      "value": "22u",
+      "value_si": 2.2e-05,
+      "page": "BOARD_DRAFT",
+      "x": 2480,
+      "y": 530,
+      "connections": {
+        "1": "VDD18",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C31",
+      "kind": "C",
+      "value": "100n",
+      "value_si": 1e-07,
+      "page": "BOARD_DRAFT",
+      "x": 1820,
+      "y": 660,
+      "connections": {
+        "1": "VDD18",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "U5",
+      "kind": "IC",
+      "mpn": "TPS7H4010-SEP",
+      "package": "RNP30_EP",
+      "value": "TPS7H4010-SEP",
+      "page": "BOARD_DRAFT",
+      "x": 180,
+      "y": 860,
+      "connections": {
+        "1": "VDD25_SW",
+        "2": "VDD25_SW",
+        "3": "VDD25_SW",
+        "4": "VDD25_SW",
+        "5": "VDD25_SW",
+        "6": "VDD25_BOOT",
+        "7": "VDD25_VCC",
+        "8": "GND",
+        "9": "VDD25_RT",
+        "10": "VDD25_SS",
+        "11": "VDD25_FB",
+        "16": "VDD25_PG",
+        "17": "GND",
+        "18": "P3V3_PGOOD",
+        "19": "GND",
+        "EP": "GND",
+        "20": "P5V_IN",
+        "21": "P5V_IN",
+        "22": "P5V_IN",
+        "12": "GND",
+        "13": "GND",
+        "14": "GND",
+        "15": "GND",
+        "23": "GND",
+        "24": "GND",
+        "25": "GND",
+        "26": "GND",
+        "27": "GND",
+        "28": "GND",
+        "29": "GND",
+        "30": "GND"
+      }
+    },
+    {
+      "ref": "L41",
+      "kind": "L",
+      "value": "2.2u",
+      "value_si": 2.2e-06,
+      "page": "BOARD_DRAFT",
+      "x": 520,
+      "y": 860,
+      "connections": {
+        "1": "VDD25_SW",
+        "2": "VDD25"
+      }
+    },
+    {
+      "ref": "R41",
+      "kind": "R",
+      "value": "14850",
+      "value_si": 14850,
+      "page": "BOARD_DRAFT",
+      "x": 740,
+      "y": 860,
+      "connections": {
+        "1": "VDD25",
+        "2": "VDD25_FB"
+      }
+    },
+    {
+      "ref": "R42",
+      "kind": "R",
+      "value": "10k",
+      "value_si": 10000,
+      "page": "BOARD_DRAFT",
+      "x": 960,
+      "y": 860,
+      "connections": {
+        "1": "VDD25_FB",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R43",
+      "kind": "R",
+      "value": "78.7k",
+      "value_si": 78700,
+      "page": "BOARD_DRAFT",
+      "x": 1180,
+      "y": 860,
+      "connections": {
+        "1": "VDD25_RT",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R45",
+      "kind": "R",
+      "value": "100k",
+      "value_si": 100000,
+      "page": "BOARD_DRAFT",
+      "x": 740,
+      "y": 990,
+      "connections": {
+        "1": "VDD25",
+        "2": "VDD25_PG"
+      }
+    },
+    {
+      "ref": "C41",
+      "kind": "C",
+      "value": "470n",
+      "value_si": 4.7e-07,
+      "page": "BOARD_DRAFT",
+      "x": 960,
+      "y": 990,
+      "connections": {
+        "1": "VDD25_BOOT",
+        "2": "VDD25_SW"
+      }
+    },
+    {
+      "ref": "C42",
+      "kind": "C",
+      "value": "2.2u",
+      "value_si": 2.2e-06,
+      "page": "BOARD_DRAFT",
+      "x": 1180,
+      "y": 990,
+      "connections": {
+        "1": "VDD25_VCC",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C43",
+      "kind": "C",
+      "value": "22n",
+      "value_si": 2.2e-08,
+      "page": "BOARD_DRAFT",
+      "x": 520,
+      "y": 1120,
+      "connections": {
+        "1": "VDD25_SS",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C44",
+      "kind": "C",
+      "value": "10u",
+      "value_si": 1e-05,
+      "page": "BOARD_DRAFT",
+      "x": 740,
+      "y": 1120,
+      "connections": {
+        "1": "P5V_IN",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C45",
+      "kind": "C",
+      "value": "10u",
+      "value_si": 1e-05,
+      "page": "BOARD_DRAFT",
+      "x": 960,
+      "y": 1120,
+      "connections": {
+        "1": "P5V_IN",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C46",
+      "kind": "C",
+      "value": "470n",
+      "value_si": 4.7e-07,
+      "page": "BOARD_DRAFT",
+      "x": 1180,
+      "y": 1120,
+      "connections": {
+        "1": "P5V_IN",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C47",
+      "kind": "C",
+      "value": "22u",
+      "value_si": 2.2e-05,
+      "page": "BOARD_DRAFT",
+      "x": 520,
+      "y": 1250,
+      "connections": {
+        "1": "VDD25",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C48",
+      "kind": "C",
+      "value": "22u",
+      "value_si": 2.2e-05,
+      "page": "BOARD_DRAFT",
+      "x": 740,
+      "y": 1250,
+      "connections": {
+        "1": "VDD25",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C49",
+      "kind": "C",
+      "value": "22u",
+      "value_si": 2.2e-05,
+      "page": "BOARD_DRAFT",
+      "x": 960,
+      "y": 1250,
+      "connections": {
+        "1": "VDD25",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C50",
+      "kind": "C",
+      "value": "22u",
+      "value_si": 2.2e-05,
+      "page": "BOARD_DRAFT",
+      "x": 1180,
+      "y": 1250,
+      "connections": {
+        "1": "VDD25",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C51",
+      "kind": "C",
+      "value": "100n",
+      "value_si": 1e-07,
+      "page": "BOARD_DRAFT",
+      "x": 520,
+      "y": 1380,
+      "connections": {
+        "1": "VDD25",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "U6",
+      "kind": "IC",
+      "mpn": "TPS7H4010-SEP",
+      "package": "RNP30_EP",
+      "value": "TPS7H4010-SEP",
+      "page": "BOARD_DRAFT",
+      "x": 1480,
+      "y": 860,
+      "connections": {
+        "1": "VCORE_SW",
+        "2": "VCORE_SW",
+        "3": "VCORE_SW",
+        "4": "VCORE_SW",
+        "5": "VCORE_SW",
+        "6": "VCORE_BOOT",
+        "7": "VCORE_VCC",
+        "8": "GND",
+        "9": "VCORE_RT",
+        "10": "VCORE_SS",
+        "11": "VCORE",
+        "16": "VCORE_PG",
+        "17": "GND",
+        "18": "P3V3_PGOOD",
+        "19": "GND",
+        "EP": "GND",
+        "20": "P5V_IN",
+        "21": "P5V_IN",
+        "22": "P5V_IN",
+        "12": "GND",
+        "13": "GND",
+        "14": "GND",
+        "15": "GND",
+        "23": "GND",
+        "24": "GND",
+        "25": "GND",
+        "26": "GND",
+        "27": "GND",
+        "28": "GND",
+        "29": "GND",
+        "30": "GND"
+      }
+    },
+    {
+      "ref": "L61",
+      "kind": "L",
+      "value": "2.2u",
+      "value_si": 2.2e-06,
+      "page": "BOARD_DRAFT",
+      "x": 1820,
+      "y": 860,
+      "connections": {
+        "1": "VCORE_SW",
+        "2": "VCORE"
+      }
+    },
+    {
+      "ref": "R63",
+      "kind": "R",
+      "value": "78.7k",
+      "value_si": 78700,
+      "page": "BOARD_DRAFT",
+      "x": 2480,
+      "y": 860,
+      "connections": {
+        "1": "VCORE_RT",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R65",
+      "kind": "R",
+      "value": "100k",
+      "value_si": 100000,
+      "page": "BOARD_DRAFT",
+      "x": 2040,
+      "y": 990,
+      "connections": {
+        "1": "VCORE",
+        "2": "VCORE_PG"
+      }
+    },
+    {
+      "ref": "C61",
+      "kind": "C",
+      "value": "470n",
+      "value_si": 4.7e-07,
+      "page": "BOARD_DRAFT",
+      "x": 2260,
+      "y": 990,
+      "connections": {
+        "1": "VCORE_BOOT",
+        "2": "VCORE_SW"
+      }
+    },
+    {
+      "ref": "C62",
+      "kind": "C",
+      "value": "2.2u",
+      "value_si": 2.2e-06,
+      "page": "BOARD_DRAFT",
+      "x": 2480,
+      "y": 990,
+      "connections": {
+        "1": "VCORE_VCC",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C63",
+      "kind": "C",
+      "value": "22n",
+      "value_si": 2.2e-08,
+      "page": "BOARD_DRAFT",
+      "x": 1820,
+      "y": 1120,
+      "connections": {
+        "1": "VCORE_SS",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C64",
+      "kind": "C",
+      "value": "10u",
+      "value_si": 1e-05,
+      "page": "BOARD_DRAFT",
+      "x": 2040,
+      "y": 1120,
+      "connections": {
+        "1": "P5V_IN",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C65",
+      "kind": "C",
+      "value": "10u",
+      "value_si": 1e-05,
+      "page": "BOARD_DRAFT",
+      "x": 2260,
+      "y": 1120,
+      "connections": {
+        "1": "P5V_IN",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C66",
+      "kind": "C",
+      "value": "470n",
+      "value_si": 4.7e-07,
+      "page": "BOARD_DRAFT",
+      "x": 2480,
+      "y": 1120,
+      "connections": {
+        "1": "P5V_IN",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C67",
+      "kind": "C",
+      "value": "22u",
+      "value_si": 2.2e-05,
+      "page": "BOARD_DRAFT",
+      "x": 1820,
+      "y": 1250,
+      "connections": {
+        "1": "VCORE",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C68",
+      "kind": "C",
+      "value": "22u",
+      "value_si": 2.2e-05,
+      "page": "BOARD_DRAFT",
+      "x": 2040,
+      "y": 1250,
+      "connections": {
+        "1": "VCORE",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C69",
+      "kind": "C",
+      "value": "22u",
+      "value_si": 2.2e-05,
+      "page": "BOARD_DRAFT",
+      "x": 2260,
+      "y": 1250,
+      "connections": {
+        "1": "VCORE",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C70",
+      "kind": "C",
+      "value": "22u",
+      "value_si": 2.2e-05,
+      "page": "BOARD_DRAFT",
+      "x": 2480,
+      "y": 1250,
+      "connections": {
+        "1": "VCORE",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C71",
+      "kind": "C",
+      "value": "100n",
+      "value_si": 1e-07,
+      "page": "BOARD_DRAFT",
+      "x": 1820,
+      "y": 1380,
+      "connections": {
+        "1": "VCORE",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "X1",
+      "kind": "IC",
+      "mpn": "POLARFIRE_LOGICAL_PORTS",
+      "package": "NO_FOOTPRINT",
+      "value": "MPF300T-FC484M PORTS ONLY",
+      "page": "BOARD_DRAFT",
+      "x": 1850,
+      "y": 1620,
+      "connections": {
+        "CSN": "ADC_CS_N",
+        "SCLK": "ADC_SCLK",
+        "MOSI": "ADC_MOSI",
+        "MISO": "ADC_MISO",
+        "CLK20": "CLK20M_FPGA",
+        "TCK": "J_TCK",
+        "TDO": "J_TDO",
+        "TMS": "J_TMS",
+        "TDI": "J_TDI",
+        "TRSTB": "J_TRSTB",
+        "DEVRST": "DEVRST_N",
+        "VDD": "VCORE",
+        "VDD18": "VDD18",
+        "VDD25": "VDD25",
+        "VDDI3": "P3V3",
+        "GPIO3V3": "P3V3",
+        "AUX3V3": "P3V3",
+        "VSS": "GND"
+      }
+    },
+    {
+      "ref": "J1",
+      "kind": "IC",
+      "mpn": "HTST-105-01-L-DV-A",
+      "package": "JTAG_2X5",
+      "value": "HTST-105-01-L-DV-A",
+      "page": "BOARD_DRAFT",
+      "x": 2300,
+      "y": 1620,
+      "connections": {
+        "1": "J_TCK",
+        "2": "GND",
+        "3": "J_TDO",
+        "4": "NC_J1_4",
+        "5": "J_TMS",
+        "6": "P3V3",
+        "7": "NC_J1_7",
+        "8": "J_TRSTB",
+        "9": "J_TDI",
+        "10": "GND"
+      }
+    },
+    {
+      "ref": "R90",
+      "kind": "R",
+      "value": "1k",
+      "value_si": 1000,
+      "page": "BOARD_DRAFT",
+      "x": 1850,
+      "y": 2010,
+      "connections": {
+        "1": "J_TCK",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R91",
+      "kind": "R",
+      "value": "1k",
+      "value_si": 1000,
+      "page": "BOARD_DRAFT",
+      "x": 2120,
+      "y": 2010,
+      "connections": {
+        "1": "J_TRSTB",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R92",
+      "kind": "R",
+      "value": "1k",
+      "value_si": 1000,
+      "page": "BOARD_DRAFT",
+      "x": 2390,
+      "y": 2010,
+      "connections": {
+        "1": "P3V3",
+        "2": "DEVRST_N"
+      }
+    },
+    {
+      "ref": "C90",
+      "kind": "C",
+      "value": "100n",
+      "value_si": 1e-07,
+      "page": "BOARD_DRAFT",
+      "x": 1700,
+      "y": 2310,
+      "connections": {
+        "1": "VCORE",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C91",
+      "kind": "C",
+      "value": "100n",
+      "value_si": 1e-07,
+      "page": "BOARD_DRAFT",
+      "x": 1940,
+      "y": 2310,
+      "connections": {
+        "1": "VDD18",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C92",
+      "kind": "C",
+      "value": "100n",
+      "value_si": 1e-07,
+      "page": "BOARD_DRAFT",
+      "x": 2180,
+      "y": 2310,
+      "connections": {
+        "1": "VDD25",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C93",
+      "kind": "C",
+      "value": "100n",
+      "value_si": 1e-07,
+      "page": "BOARD_DRAFT",
+      "x": 2420,
+      "y": 2310,
+      "connections": {
+        "1": "P3V3",
+        "2": "GND"
+      }
+    }
+  ]
+}

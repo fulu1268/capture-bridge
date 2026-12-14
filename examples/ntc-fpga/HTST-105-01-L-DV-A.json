@@ -1,0 +1,92 @@
+{
+  "mpn": "HTST-105-01-L-DV-A",
+  "package": "JTAG_2X5",
+  "reviewed": true,
+  "pins": {
+    "1": {
+      "name": "TCK",
+      "type": "passive",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 17
+      }
+    },
+    "2": {
+      "name": "GND_2",
+      "type": "passive",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 17
+      },
+      "datasheet_name": "GND"
+    },
+    "3": {
+      "name": "TDO",
+      "type": "passive",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 17
+      }
+    },
+    "4": {
+      "name": "PROG_MODE",
+      "type": "passive",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 17
+      }
+    },
+    "5": {
+      "name": "TMS",
+      "type": "passive",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 17
+      }
+    },
+    "6": {
+      "name": "VJTAG",
+      "type": "passive",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 17
+      }
+    },
+    "7": {
+      "name": "VPUMP",
+      "type": "passive",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 17
+      }
+    },
+    "8": {
+      "name": "TRST",
+      "type": "passive",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 17
+      }
+    },
+    "9": {
+      "name": "TDI",
+      "type": "passive",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 17
+      }
+    },
+    "10": {
+      "name": "GND_10",
+      "type": "passive",
+      "source": {
+        "document_id": "c4c23170eed0828bf6a27edea9efa65eda60cabafbae4f6e2a3a7f22156ce4dd",
+        "page": 17
+      },
+      "datasheet_name": "GND"
+    }
+  },
+  "limitations": [
+    "Figure 1-6 JTAG programming, pins 4 and 7 isolated."
+  ]
+}

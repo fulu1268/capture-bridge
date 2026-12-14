@@ -1,0 +1,106 @@
+{
+  "mpn": "SCO105-20.000MHz",
+  "package": "SMD7050_4",
+  "reviewed": true,
+  "pins": {
+    "1": {
+      "name": "OE_OR_NC",
+      "type": "input",
+      "source": {
+        "document_id": "9fb5331096bcf90a72117bd0338eeee88bed7b86a2d2c789924903f69321c4cb",
+        "page": 2
+      }
+    },
+    "2": {
+      "name": "GND",
+      "type": "power",
+      "source": {
+        "document_id": "9fb5331096bcf90a72117bd0338eeee88bed7b86a2d2c789924903f69321c4cb",
+        "page": 1
+      }
+    },
+    "3": {
+      "name": "OUT",
+      "type": "output",
+      "source": {
+        "document_id": "9fb5331096bcf90a72117bd0338eeee88bed7b86a2d2c789924903f69321c4cb",
+        "page": 1
+      }
+    },
+    "4": {
+      "name": "VDD",
+      "type": "power",
+      "source": {
+        "document_id": "9fb5331096bcf90a72117bd0338eeee88bed7b86a2d2c789924903f69321c4cb",
+        "page": 1
+      }
+    }
+  },
+  "facts": [
+    {
+      "name": "family_voltage_options_v",
+      "value": [
+        1.8,
+        2.5,
+        3.3,
+        5.0
+      ],
+      "source": {
+        "document_id": "9fb5331096bcf90a72117bd0338eeee88bed7b86a2d2c789924903f69321c4cb",
+        "page": 1
+      }
+    },
+    {
+      "name": "output_type",
+      "value": "CMOS",
+      "source": {
+        "document_id": "9fb5331096bcf90a72117bd0338eeee88bed7b86a2d2c789924903f69321c4cb",
+        "page": 1
+      }
+    },
+    {
+      "name": "pin1_options",
+      "value": [
+        "enable",
+        "NC"
+      ],
+      "source": {
+        "document_id": "9fb5331096bcf90a72117bd0338eeee88bed7b86a2d2c789924903f69321c4cb",
+        "page": 2
+      }
+    },
+    {
+      "name": "family_operating_temperature_options_c",
+      "value": [
+        {
+          "min": 0,
+          "max": 70
+        },
+        {
+          "min": -20,
+          "max": 70
+        },
+        {
+          "min": -40,
+          "max": 85
+        }
+      ],
+      "source": {
+        "document_id": "9fb5331096bcf90a72117bd0338eeee88bed7b86a2d2c789924903f69321c4cb",
+        "page": 1
+      }
+    },
+    {
+      "name": "decoupling_f",
+      "value": 1e-07,
+      "source": {
+        "document_id": "9fb5331096bcf90a72117bd0338eeee88bed7b86a2d2c789924903f69321c4cb",
+        "page": 2
+      }
+    }
+  ],
+  "limitations": [
+    "20 MHz is requested by user. Exact supply, temperature, stability and OE ordering suffix must be confirmed; family data is not an exact orderable-part certificate.",
+    "5 V output must not connect directly to FPGA GPIO."
+  ]
+}

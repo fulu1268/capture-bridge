@@ -6,3 +6,8 @@ __pycache__/
 *.dsn
 *.DSN
 *.opj
+runtime/
+probe.tcl
+probe.txt
+*.olb
+*.OLB

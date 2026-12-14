@@ -1,0 +1,238 @@
+{
+  "checks": [
+    {
+      "id": "actual_nets",
+      "title": "실제 Capture 핀 연결 일치",
+      "kind": "connectivity"
+    },
+    {
+      "id": "actual_values",
+      "title": "실제 Capture 부품값 일치",
+      "kind": "capture_values"
+    },
+    {
+      "id": "sensor_temperature",
+      "title": "NTC 요구 온도 범위 보증",
+      "kind": "temperature",
+      "ref": "TH1",
+      "min_c": -55,
+      "max_c": 125,
+      "accepted_exception": "사용자 지정 NTC 유지; -55..-40 C는 미보증·실측 평가"
+    },
+    {
+      "id": "part_U1",
+      "title": "U1 출처 기반 핀 검토",
+      "kind": "part_reviewed",
+      "ref": "U1"
+    },
+    {
+      "id": "part_U2",
+      "title": "U2 출처 기반 핀 검토",
+      "kind": "part_reviewed",
+      "ref": "U2"
+    },
+    {
+      "id": "part_TH1",
+      "title": "TH1 출처 기반 핀 검토",
+      "kind": "part_reviewed",
+      "ref": "TH1"
+    },
+    {
+      "id": "part_U3",
+      "title": "U3 출처 기반 핀 검토",
+      "kind": "part_reviewed",
+      "ref": "U3"
+    },
+    {
+      "id": "feedback",
+      "title": "3.3 V 피드백 분압 및 토폴로지",
+      "kind": "divider",
+      "top": "R1",
+      "bottom": "R2",
+      "output_net": "P3V3",
+      "feedback_net": "BUCK_FB",
+      "ground_net": "GND",
+      "reference_v": 1.006,
+      "target_v": 3.3,
+      "relative_tolerance": 0.005
+    },
+    {
+      "id": "U1_EP",
+      "title": "U1.EP 연결",
+      "kind": "pin_net",
+      "ref": "U1",
+      "pin": "EP",
+      "net": "GND"
+    },
+    {
+      "id": "U2_2",
+      "title": "U2.2 연결",
+      "kind": "pin_net",
+      "ref": "U2",
+      "pin": "2",
+      "net": "P3V3"
+    },
+    {
+      "id": "U2_13",
+      "title": "U2.13 연결",
+      "kind": "pin_net",
+      "ref": "U2",
+      "pin": "13",
+      "net": "P3V3"
+    },
+    {
+      "id": "U2_4",
+      "title": "U2.4 연결",
+      "kind": "pin_net",
+      "ref": "U2",
+      "pin": "4",
+      "net": "NTC_ADC"
+    },
+    {
+      "id": "U3_2",
+      "title": "U3.2 연결",
+      "kind": "pin_net",
+      "ref": "U3",
+      "pin": "2",
+      "net": "CLK20M_RAW"
+    },
+    {
+      "id": "U3_5",
+      "title": "U3.5 연결",
+      "kind": "pin_net",
+      "ref": "U3",
+      "pin": "5",
+      "net": "P3V3"
+    },
+    {
+      "id": "X1_VDD",
+      "title": "X1.VDD 연결",
+      "kind": "pin_net",
+      "ref": "X1",
+      "pin": "VDD",
+      "net": "VCORE"
+    },
+    {
+      "id": "X1_VDD18",
+      "title": "X1.VDD18 연결",
+      "kind": "pin_net",
+      "ref": "X1",
+      "pin": "VDD18",
+      "net": "VDD18"
+    },
+    {
+      "id": "X1_VDD25",
+      "title": "X1.VDD25 연결",
+      "kind": "pin_net",
+      "ref": "X1",
+      "pin": "VDD25",
+      "net": "VDD25"
+    },
+    {
+      "id": "X1_VDDI3",
+      "title": "X1.VDDI3 연결",
+      "kind": "pin_net",
+      "ref": "X1",
+      "pin": "VDDI3",
+      "net": "P3V3"
+    },
+    {
+      "id": "X1_CLK20",
+      "title": "X1.CLK20 연결",
+      "kind": "pin_net",
+      "ref": "X1",
+      "pin": "CLK20",
+      "net": "CLK20M_FPGA"
+    },
+    {
+      "id": "J1_6",
+      "title": "J1.6 연결",
+      "kind": "pin_net",
+      "ref": "J1",
+      "pin": "6",
+      "net": "P3V3"
+    },
+    {
+      "id": "U4_18",
+      "title": "U4.18 연결",
+      "kind": "pin_net",
+      "ref": "U4",
+      "pin": "18",
+      "net": "P3V3_PGOOD"
+    },
+    {
+      "id": "U5_18",
+      "title": "U5.18 연결",
+      "kind": "pin_net",
+      "ref": "U5",
+      "pin": "18",
+      "net": "P3V3_PGOOD"
+    },
+    {
+      "id": "U6_18",
+      "title": "U6.18 연결",
+      "kind": "pin_net",
+      "ref": "U6",
+      "pin": "18",
+      "net": "P3V3_PGOOD"
+    },
+    {
+      "id": "U6_11",
+      "title": "U6.11 연결",
+      "kind": "pin_net",
+      "ref": "U6",
+      "pin": "11",
+      "net": "VCORE"
+    },
+    {
+      "id": "fpga_complete",
+      "title": "FPGA 484핀·전원·클록 핀·JTAG 전체 연결 완료",
+      "kind": "manual"
+    },
+    {
+      "id": "power_estimate",
+      "title": "FPGA 전원 용량/MPE 및 VDDI3 선행 시퀀스",
+      "kind": "manual"
+    },
+    {
+      "id": "osc_order",
+      "title": "SCO105 정확한 전압·OE·온도 주문 코드 확인",
+      "kind": "manual"
+    },
+    {
+      "id": "ntc_calibration",
+      "title": "목표 정확도, NTC 공차·자기발열·-55 C 실측",
+      "kind": "manual"
+    },
+    {
+      "id": "adc_settling",
+      "title": "SPI 속도 및 SAR 정착·필터·노이즈 검증",
+      "kind": "manual"
+    },
+    {
+      "id": "buck_3a",
+      "title": "5 V 공차/3 A 부하·루프 안정도·열·과도응답",
+      "kind": "manual"
+    },
+    {
+      "id": "inductor_rating",
+      "title": "인덕터 포화전류가 IC 전류제한 최대값보다 큰지 검증",
+      "kind": "manual"
+    },
+    {
+      "id": "capacitor_rating",
+      "title": "정격·DC 바이어스 유효용량·ESR 확인",
+      "kind": "manual"
+    },
+    {
+      "id": "pcb",
+      "title": "풋프린트 EP 매핑·배치·ERC 및 PCB 검토",
+      "kind": "manual"
+    },
+    {
+      "id": "board_environment",
+      "title": "센서와 별개로 보드 온도/방사선 요건 확정",
+      "kind": "manual"
+    }
+  ]
+}

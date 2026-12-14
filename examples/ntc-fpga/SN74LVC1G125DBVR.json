@@ -1,0 +1,74 @@
+{
+  "mpn": "SN74LVC1G125DBVR",
+  "package": "DBV5",
+  "reviewed": true,
+  "pins": {
+    "1": {
+      "name": "OE_N",
+      "type": "input",
+      "source": {
+        "document_id": "1098d46e4565695e9823a08309bc581e2c9ead26b19e99a43a011a38642b27ca",
+        "page": 3
+      }
+    },
+    "2": {
+      "name": "A",
+      "type": "input",
+      "source": {
+        "document_id": "1098d46e4565695e9823a08309bc581e2c9ead26b19e99a43a011a38642b27ca",
+        "page": 3
+      }
+    },
+    "3": {
+      "name": "GND",
+      "type": "power",
+      "source": {
+        "document_id": "1098d46e4565695e9823a08309bc581e2c9ead26b19e99a43a011a38642b27ca",
+        "page": 3
+      }
+    },
+    "4": {
+      "name": "Y",
+      "type": "output",
+      "source": {
+        "document_id": "1098d46e4565695e9823a08309bc581e2c9ead26b19e99a43a011a38642b27ca",
+        "page": 3
+      }
+    },
+    "5": {
+      "name": "VCC",
+      "type": "power",
+      "source": {
+        "document_id": "1098d46e4565695e9823a08309bc581e2c9ead26b19e99a43a011a38642b27ca",
+        "page": 3
+      }
+    }
+  },
+  "facts": [
+    {
+      "name": "input_voltage_v",
+      "value": {
+        "min": 0,
+        "max": 5.5
+      },
+      "source": {
+        "document_id": "1098d46e4565695e9823a08309bc581e2c9ead26b19e99a43a011a38642b27ca",
+        "page": 5
+      }
+    },
+    {
+      "name": "supply_voltage_v",
+      "value": {
+        "min": 1.65,
+        "max": 5.5
+      },
+      "source": {
+        "document_id": "1098d46e4565695e9823a08309bc581e2c9ead26b19e99a43a011a38642b27ca",
+        "page": 5
+      }
+    }
+  ],
+  "limitations": [
+    "Added clock buffer is a catalog part, not a radiation-qualified substitute. Verify board environment and timing."
+  ]
+}
