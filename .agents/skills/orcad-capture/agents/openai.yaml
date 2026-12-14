@@ -1,0 +1,4 @@
+interface:
+  display_name: "OrCAD X Capture"
+  short_description: "데이터시트 근거로 OrCAD 회로를 생성하고 실제 핀 연결을 검증합니다"
+  default_prompt: "$orcad-capture로 지정한 부품의 회로를 작성하고 저장한 뒤 연결과 풋프린트를 검토해 주세요."

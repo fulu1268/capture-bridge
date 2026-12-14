@@ -1,4 +1,5 @@
 """Bounded JSON transport to the in-process Capture Tcl bridge. No retries."""
+
 import json
 import socket
 
@@ -12,9 +13,28 @@ class CaptureClient:
         self.port, self.timeout = port, timeout
 
     def request(self, command, **arguments):
-        if command not in {'status', 'generate', 'inspect', 'save', 'reopen'}:
+        if command not in {
+            'drc',
+            'list_designs',
+            'library_part',
+            'flat_nets',
+            'edit_copy',
+            'capabilities',
+            'library_search',
+            'active_page',
+            'status',
+            'generate',
+            'inspect',
+            'save',
+            'reopen',
+        }:
             raise ValueError('Unsupported bridge command')
-        payload = json.dumps({'command': command, **arguments}, ensure_ascii=True, allow_nan=False).encode('ascii') + b'\n'
+        payload = (
+            json.dumps({'command': command, **arguments}, ensure_ascii=True, allow_nan=False).encode(
+                'ascii'
+            )
+            + b'\n'
+        )
         if len(payload) > 262144:
             raise ValueError('Request exceeds 256 KiB')
         try:
@@ -23,7 +43,9 @@ class CaptureClient:
                 with conn.makefile('rb') as stream:
                     line = stream.readline(1048577)
         except OSError as exc:
-            raise BridgeError('Capture transport failed; mutation outcome is unknown. Inspect before retrying.') from exc
+            raise BridgeError(
+                'Capture transport failed; mutation outcome is unknown. Inspect before retrying.'
+            ) from exc
         if len(line) > 1048576 or not line.endswith(b'\n'):
             raise BridgeError('Invalid or incomplete bridge response; outcome may be unknown')
         try:

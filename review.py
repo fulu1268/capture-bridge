@@ -5,9 +5,10 @@ import hashlib
 import json
 import math
 import re
-from circuit import compare_connectivity, identifier
+from circuit import compare_connectivity, identifier, validate_circuit
+from workflow import electrical_review, verify_readback
 
-KINDS={'connectivity','capture_values','pin_net','value','divider','temperature','part_reviewed','manual'}
+KINDS={'footprints','erc','capture_readback','connectivity','capture_values','pin_net','value','divider','temperature','part_reviewed','manual'}
 
 def number(value):
     if type(value) not in (int,float) or not math.isfinite(value):
@@ -55,6 +56,32 @@ def review_circuit(spec, checklist, get_part, observed=None):
         try:
             if kind=='manual':
                 row['reason']='Requires independent engineering evidence; caller PASS claims are not accepted.'
+            elif kind=='footprints':
+                row['scope']='capture_observation'
+                if observed is None:
+                    row['reason']='Capture was not inspected.'
+                else:
+                    names={c['ref']:c.get('footprint','').strip() for c in observed['components']}
+                    missing=sorted(ref for ref in by_ref if not names.get(ref))
+                    mismatch=sorted(ref for ref,c in by_ref.items() if c.get('footprint')
+                                    and names.get(ref) and c['footprint']!=names[ref])
+                    passed=(not missing and not mismatch and set(names)==set(by_ref)
+                            and len(names)==len(observed['components']))
+                    row.update(status='PASS' if passed else 'FAIL',
+                               evidence=dict(missing=missing,mismatched=mismatch,
+                                             unexpected=sorted(set(names)-set(by_ref))))
+            elif kind=='erc':
+                result=electrical_review(validate_circuit(spec,get_part))
+                row.update(evidence=result,status='NOT_RUN' if result['status']=='REVIEW' else result['status'])
+                if result['status']=='REVIEW':
+                    row['reason']='Unresolved pins or net warnings require review.'
+            elif kind=='capture_readback':
+                row['scope']='capture_observation'
+                if observed is None:
+                    row['reason']='Capture was not inspected.'
+                else:
+                    result=verify_readback(validate_circuit(spec,get_part),observed)
+                    row.update(status='PASS' if result['passed'] else 'FAIL',evidence=result)
             elif kind=='capture_values':
                 row['scope']='capture_observation'
                 if observed is None:
@@ -71,7 +98,10 @@ def review_circuit(spec, checklist, get_part, observed=None):
                 if observed is None:
                     row['reason']='Capture was not inspected.'
                 else:
-                    result=compare_connectivity(spec,observed)
+                    if spec.get('hierarchical') or len({c.get('page','PAGE1') for c in components})>1:
+                        result=verify_readback(spec,observed)
+                    else:
+                        result=compare_connectivity(spec,observed)
                     row.update(status='PASS' if result['passed'] else 'FAIL',evidence=result)
             elif kind=='part_reviewed':
                 c=by_ref[check['ref']]

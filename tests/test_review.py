@@ -82,3 +82,20 @@ class ReviewTests(unittest.TestCase):
     def test_missing_source_is_not_run(self):
         del self.part['facts'][0]['source']
         self.assertEqual(self.run_check({'kind':'temperature','ref':'TH1','min_c':0,'max_c':100})['checks'][0]['status'],'NOT_RUN')
+
+    def test_capture_footprints_reports_missing_and_mismatched_references(self):
+        self.spec['components'][0]['footprint']='NTC_TH'
+        self.assertEqual(self.run_check({'kind':'footprints'})['checks'][0]['status'],'NOT_RUN')
+        obs=dict(components=[dict(ref=c['ref'],footprint='WRONG') for c in self.spec['components']])
+        obs['components'][1]['footprint']=''
+        result=self.run_check({'kind':'footprints'},obs)['checks'][0]
+        self.assertEqual(result['status'],'FAIL')
+        self.assertEqual(result['evidence']['missing'],['R1'])
+        self.assertEqual(result['evidence']['mismatched'],['TH1'])
+
+    def test_erc_in_checklist_records_unresolved_pins(self):
+        self.spec['components']=[dict(ref='R1',kind='R',value='1k',x=200,y=200,
+                                      connections={'1':'INPUT','2':'OUTPUT'})]
+        row=self.run_check({'kind':'erc'})['checks'][0]
+        self.assertEqual(row['status'],'NOT_RUN')
+        self.assertEqual(row['evidence']['status'],'REVIEW')

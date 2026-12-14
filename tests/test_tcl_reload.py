@@ -10,7 +10,7 @@ class ReloadGuardTests(unittest.TestCase):
 proc GetActivePage {} {error "Command Requires SchematicView"}
 proc DboState {} {return status}
 proc ::capture_bridge::design {n} {variable designs; return [dict get $designs $n]}
-proc fakeDesign {method args} {return 0}
+proc fakeDesign {method args} {if {$method eq "GetSchematic"} {return fakeDesign}; return 0}
 proc ::capture_bridge::path {n} {return [info nameofexecutable]}
 proc ::capture_bridge::session {} {return fakeSession}
 proc ::capture_bridge::check {args} {}
@@ -28,7 +28,7 @@ proc fakeSession {method args} {
 }
 ''')
         source=(Path(__file__).resolve().parents[1]/'bridge.tcl').read_text(encoding='utf8')
-        t.eval(source[source.index('proc ::capture_bridge::reload '):source.index('proc ::capture_bridge::inspect ')])
+        t.eval(source[source.index('proc ::capture_bridge::load_saved '):source.index('proc ::capture_bridge::inspect ')])
         with self.assertRaisesRegex(tkinter.TclError,'READ_FAILED'):
             t.eval('::capture_bridge::reload TEST')
         self.assertEqual(t.eval('::capture_bridge::reload TEST'),'OK')
@@ -46,6 +46,6 @@ proc ::capture_bridge::session {} {return fakeSession}
 proc fakeSession {args} {error REMOVE_WAS_CALLED}
 ''')
         source=(Path(__file__).resolve().parents[1]/'bridge.tcl').read_text(encoding='utf8')
-        t.eval(source[source.index('proc ::capture_bridge::reload '):source.index('proc ::capture_bridge::inspect ')])
+        t.eval(source[source.index('proc ::capture_bridge::load_saved '):source.index('proc ::capture_bridge::inspect ')])
         with self.assertRaisesRegex(tkinter.TclError,'Unsaved'):
             t.eval('::capture_bridge::reload TEST')
